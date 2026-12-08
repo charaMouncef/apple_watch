@@ -3,7 +3,7 @@ export const navLinks = [
   { label: "Mac", link: "https://macbook3d-mouncef.netlify.app" },
   { label: "iPhone", link: "https://iphone-mouncef.netlify.app" },
   { label: "Watch", link: "https://watch3d-mouncef.netlify.app" },
-  { label: "Vision", link: "#" },
+  { label: "Vision", link: "https://vision-mouncef.netlify.app" },
   { label: "AirPods", link: "https://airpods-mouncef.netlify.app" },
 ];
 
